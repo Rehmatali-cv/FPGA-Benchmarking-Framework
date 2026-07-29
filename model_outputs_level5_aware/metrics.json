@@ -1,0 +1,32 @@
+{
+    "base_oof_metrics": {
+        "accuracy": 0.771551724137931,
+        "balanced_accuracy": 0.7577366127023661,
+        "macro_f1": 0.7611912610979676,
+        "weighted_f1": 0.7720977664006569,
+        "level5_precision": 0.5344827586206896,
+        "level5_recall": 0.5636363636363636,
+        "level5_f1": 0.5486725663716814
+    },
+    "level5_aware_oof_metrics": {
+        "accuracy": 0.771551724137931,
+        "balanced_accuracy": 0.7577366127023661,
+        "macro_f1": 0.7611912610979676,
+        "weighted_f1": 0.7720977664006569,
+        "level5_precision": 0.5344827586206896,
+        "level5_recall": 0.5636363636363636,
+        "level5_f1": 0.5486725663716814
+    },
+    "best_threshold": {
+        "p5_min": 0.15,
+        "margin": 0.0
+    },
+    "n_rows": 232,
+    "n_features": 41,
+    "class_distribution": {
+        "3": 60,
+        "4": 73,
+        "5": 55,
+        "8": 44
+    }
+}

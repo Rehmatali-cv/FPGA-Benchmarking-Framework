@@ -1,0 +1,52 @@
+{
+    "model_type": "inverse_empirical_parameter_distribution_v2",
+    "goal": "target congestion level -> generator parameters",
+    "n_rows": 232,
+    "class_distribution": {
+        "3": 60,
+        "4": 73,
+        "5": 55,
+        "8": 44
+    },
+    "parameter_columns": [
+        "Target_Gates",
+        "Target_Fanin",
+        "Max_Fanout_Limit",
+        "Target_Depth",
+        "Hub_Probability",
+        "Hub_Fanout_Min",
+        "Hub_Fanout_Max",
+        "Long_Edge_Probability",
+        "Cross_Region_Fraction",
+        "Target_Pblock_Density"
+    ],
+    "cv_metrics": {
+        "cv_distribution_accuracy": 0.6379310344827587,
+        "cv_distribution_balanced_accuracy": 0.6347758405977584,
+        "cv_distribution_macro_f1": 0.6284622940085125,
+        "cv_distribution_weighted_f1": 0.6386813346028066
+    },
+    "coverage_by_level": [
+        {
+            "true_level": 3,
+            "mean_q10_q90_coverage": 0.8166666666666667,
+            "mean_q05_q95_coverage": 0.9083333333333334
+        },
+        {
+            "true_level": 4,
+            "mean_q10_q90_coverage": 0.821917808219178,
+            "mean_q05_q95_coverage": 0.8945205479452054
+        },
+        {
+            "true_level": 5,
+            "mean_q10_q90_coverage": 0.7854545454545454,
+            "mean_q05_q95_coverage": 0.8799999999999999
+        },
+        {
+            "true_level": 8,
+            "mean_q10_q90_coverage": 0.7954545454545454,
+            "mean_q05_q95_coverage": 0.875
+        }
+    ],
+    "important_note": "This is an inverse parameter distribution model, not a forward classifier. The key deliverable is sampling realistic generator parameters for a requested level. CV distribution accuracy measures separability of level-wise parameter distributions only."
+}

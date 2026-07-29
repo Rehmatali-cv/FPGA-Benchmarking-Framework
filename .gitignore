@@ -1,0 +1,16 @@
+# Python virtual environments and caches
+venv/
+__pycache__/
+*.pyc
+
+# Generated output folders
+Generated circuits/
+
+# EDA tool logs and temporary files
+*.jou
+*.log
+*.pb
+.Xil/
+*.str
+*.rtd
+*.wdf
